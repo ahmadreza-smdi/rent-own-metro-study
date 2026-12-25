@@ -12,8 +12,8 @@
     "sha256": "9f9557a811501b3bcdd1ee8a7a49fe0663be884a2f376a5551508ddb85100dd7"
   },
   "README.md": {
-    "bytes": 7356,
-    "sha256": "6dd1e2cbbccb0335ba6f553a615a86fc3caeaedb2211cbf52d764c6d6c672882"
+    "bytes": 7345,
+    "sha256": "c7366f8fa12bc11174170a65aecacc60c8b94416ae63eaae090f6911b370195c"
   },
   "assets/fonts/OFL.txt": {
     "bytes": 4719,
@@ -24,8 +24,8 @@
     "sha256": "fa26406eeda9a3c6ec3d9ea8813c3045d6dc755e30c716d5c094e8ef43be5a7f"
   },
   "build_preview.py": {
-    "bytes": 14155,
-    "sha256": "b182d6b5f9f12a82bf293278e6111de2b6e31019f3cbe9629210e9cbd5b4c754"
+    "bytes": 14144,
+    "sha256": "6a15f8e54bfaddfd2f0aa9b3820b24fe9257fd28427525050f1f53113054fb7d"
   },
   "build_scenarios.py": {
     "bytes": 5829,

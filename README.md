@@ -118,7 +118,7 @@ for the source/coverage/method/release refresh procedure.
 
 Author: [Ahmadreza Samadi](https://a-samadi.com/about.html).
 
-Dubai-based technology entrepreneur Ahmadreza Samadi is Co-Founder & Technical Lead of Appraiva, building AI real estate intelligence, and Co-Founder & CEO of Royal Abraj Group.
+Dubai-based technology entrepreneur Ahmadreza Samadi is Co-Founder & CTO at Appraiva, building AI real estate intelligence, and Co-Founder & CEO of Royal Abraj Group.
 
 ## How to cite
 
